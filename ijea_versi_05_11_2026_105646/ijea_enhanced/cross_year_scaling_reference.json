@@ -1,0 +1,44 @@
+{
+  "reference_years": [
+    2016,
+    2020,
+    2025
+  ],
+  "quantiles": [
+    0.02,
+    0.98
+  ],
+  "bounds": {
+    "water_supply": {
+      "low": 1553.3132763671874,
+      "high": 2992.163759765623,
+      "constant": false
+    },
+    "sediment": {
+      "low": 4.337599326390773e-05,
+      "high": 0.159189177751541,
+      "constant": false
+    },
+    "nitrogen": {
+      "low": 0.01245621510358937,
+      "high": 0.1841440239722441,
+      "constant": false
+    },
+    "phosphorus": {
+      "low": 0.0017121602548286318,
+      "high": 0.02689590193331241,
+      "constant": false
+    }
+  },
+  "weights": {
+    "water_supply": 0.3,
+    "sediment_regulation": 0.2,
+    "nutrient_regulation": 0.2,
+    "demand_balance": 0.25,
+    "runoff_regulation_proxy": 0.05
+  },
+  "mask": "intersection of all required components across all requested years",
+  "shared_pixels": 128183,
+  "balance_component": "bounded S/(S+D), no percentile normalization",
+  "scope": "relative screening index; common scaling alone is not empirical validation"
+}

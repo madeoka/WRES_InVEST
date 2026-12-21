@@ -1,0 +1,10 @@
+lucode,lulc_desc,usle_c,usle_p
+1,water,0.001,1.0
+2,trees,0.001,1.0
+3,grass,0.01,1.0
+4,flooded_vegetation,0.01,1.0
+5,crops,0.1,1.0
+6,shrub_and_scrub,0.03,1.0
+7,built,0.001,1.0
+8,bare,0.3,1.0
+9,snow_and_ice,0.001,1.0

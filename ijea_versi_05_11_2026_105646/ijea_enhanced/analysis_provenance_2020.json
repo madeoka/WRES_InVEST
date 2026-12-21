@@ -1,0 +1,38 @@
+{
+  "year": 2020,
+  "pipeline_version": "v32_GHSPOP_VERIFIED_LOCAL_EN",
+  "supply_demand_domain": "same exact grid and common valid-data mask for S, Ddom, Dagr, Dtotal and B",
+  "equations": {
+    "supply": "Y_mm*pixel_area_m2/1000",
+    "demand": "domestic+agricultural",
+    "balance": "supply-demand"
+  },
+  "accounting_not_hydrological_validation": true,
+  "domain_pixels": 161395,
+  "common_pixels": 144013,
+  "excluded_pixels": 17382,
+  "excluded_demand_m3_yr": 2968068.102946408,
+  "esdr_zero_demand_rule": "ESDR is NoData for D=0; separate status 2 for positive supply and 3 for S=D=0",
+  "demand_balance_component": "S/(S+D); 1 for S>0,D=0; 0.5 for S=D=0",
+  "population_temporal_plan": {
+    "source": "GHS-POP R2023A",
+    "collection": "JRC/GHSL/P2023A/GHS_POP",
+    "target_year": 2020,
+    "epochs": [
+      2020
+    ],
+    "weights": [
+      1.0
+    ],
+    "temporal_method": "native_epoch",
+    "includes_projected_epoch": false,
+    "native_band": "population_count",
+    "units": "persons/native_pixel",
+    "dataset_doi": "10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE"
+  },
+  "index_status": "completed",
+  "screening_limit": "Annual potential yield minus prescribed demand; not dependable delivered water or a routed dry-season water balance.",
+  "comparison_pixels": 128183,
+  "index_scaling_reference": "/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/ijea_enhanced/cross_year_scaling_reference.json",
+  "priority_thresholds": "scenario assumptions; no independent ecological calibration"
+}

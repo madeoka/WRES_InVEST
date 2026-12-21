@@ -1,0 +1,10 @@
+lucode,lulc_desc,load_n,eff_n,crit_len_n,proportion_subsurface_n,load_p,eff_p,crit_len_p
+1,water,0.1,0.1,10,0.0,0.05,0.1,10
+2,trees,1.0,0.7,80,0.2,0.2,0.7,80
+3,grass,2.0,0.5,50,0.2,0.4,0.5,50
+4,flooded_vegetation,2.0,0.6,70,0.2,0.4,0.6,70
+5,crops,8.0,0.3,30,0.1,1.5,0.2,30
+6,shrub_and_scrub,2.0,0.5,50,0.2,0.4,0.5,50
+7,built,5.0,0.1,10,0.0,1.0,0.1,10
+8,bare,1.0,0.1,10,0.0,0.2,0.1,10
+9,snow_and_ice,0.1,0.1,10,0.0,0.05,0.1,10

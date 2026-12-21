@@ -1,0 +1,215 @@
+{
+  "class_names": [
+    "Water bodies",
+    "Trees",
+    "Grassland",
+    "Flooded vegetation",
+    "Cropland",
+    "Shrubland",
+    "Built-up land",
+    "Bare land"
+  ],
+  "class_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "class_property": "lucode",
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      2,
+      0,
+      1,
+      3,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      6,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      6,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      3,
+      0,
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      4,
+      2
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      5
+    ]
+  ],
+  "consumers_accuracy": [
+    [
+      0.5,
+      0.8,
+      0.2222222222222222,
+      0.6666666666666666,
+      0.46153846153846156,
+      0.16666666666666666,
+      0.5714285714285714,
+      0.625
+    ]
+  ],
+  "feature_importance": {
+    "B11": 166.08213902023303,
+    "B12": 191.9398422500176,
+    "B2": 152.5345825005543,
+    "B3": 168.48443920904774,
+    "B4": 166.12854056232436,
+    "B5": 176.13290765451362,
+    "B6": 149.6656530823633,
+    "B7": 158.51374192338673,
+    "B8": 166.77010613971512,
+    "B8A": 163.4797975648886,
+    "BSI": 166.04957949559335,
+    "DEM": 204.98734307060587,
+    "EVI": 154.15064131766576,
+    "MNDWI": 184.25968125603407,
+    "NDBI": 163.9040428183249,
+    "NDVI": 147.07758107674567,
+    "NDWI": 168.65054126714801,
+    "SLOPE": 213.6591224221238
+  },
+  "kappa": 0.44444444444444436,
+  "lulc_source": "sentinel2_rf",
+  "note": "Internal point holdout metrics are not spatially independent validation. Historical accuracy requires date-matched reference labels; 2016 TOA and later surface reflectance are different inputs.",
+  "overall_accuracy": 0.5138888888888888,
+  "producers_accuracy": [
+    [
+      0.5555555555555556
+    ],
+    [
+      0.8888888888888888
+    ],
+    [
+      0.2222222222222222
+    ],
+    [
+      0.6666666666666666
+    ],
+    [
+      0.6666666666666666
+    ],
+    [
+      0.1111111111111111
+    ],
+    [
+      0.4444444444444444
+    ],
+    [
+      0.5555555555555556
+    ]
+  ],
+  "reference_year": "undocumented",
+  "rf_n_trees": 300,
+  "rf_seed": 4042,
+  "s2_collection": "COPERNICUS/S2_HARMONIZED",
+  "s2_fallback_scene_count": 169,
+  "s2_primary_scene_count": 127,
+  "s2_reflectance_type": "TOA_L1C",
+  "split_seed": 2026,
+  "train_fraction": 0.7,
+  "training_class_histogram": {
+    "1": 21,
+    "2": 21,
+    "3": 21,
+    "4": 20,
+    "5": 21,
+    "6": 21,
+    "7": 21,
+    "8": 21
+  },
+  "training_mode": "local_samples",
+  "training_sample_count": 167,
+  "validation_class_histogram": {
+    "1": 9,
+    "2": 9,
+    "3": 9,
+    "4": 9,
+    "5": 9,
+    "6": 9,
+    "7": 9,
+    "8": 9
+  },
+  "validation_mode": "class_stratified_internal_point_holdout",
+  "validation_sample_count": 72,
+  "year": 2016,
+  "accuracy": 0.5138888888888888,
+  "correct_predictions": 37,
+  "balanced_accuracy": 0.5138888888888888,
+  "zero_division_policy": "Undefined class metrics are 0 with explicit defined flags; balanced accuracy excludes zero-support classes.",
+  "macro_precision": 0.5016903235653236,
+  "weighted_precision": 0.5016903235653235,
+  "micro_precision": 0.5138888888888888,
+  "macro_recall": 0.5138888888888888,
+  "weighted_recall": 0.5138888888888888,
+  "micro_recall": 0.5138888888888888,
+  "macro_f1": 0.5030416393032492,
+  "weighted_f1": 0.5030416393032492,
+  "micro_f1": 0.5138888888888888,
+  "matrix_orientation": "rows=reference; columns=prediction"
+}

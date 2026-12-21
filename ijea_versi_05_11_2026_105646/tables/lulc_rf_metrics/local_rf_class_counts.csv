@@ -1,0 +1,9 @@
+lucode,input_unique_pixels,training_n,validation_n,class_name
+1,30,21,9,Water bodies
+2,30,21,9,Trees
+3,30,21,9,Grassland
+4,29,20,9,Flooded vegetation
+5,30,21,9,Cropland
+6,30,21,9,Shrubland
+7,30,21,9,Built-up land
+8,30,21,9,Bare land

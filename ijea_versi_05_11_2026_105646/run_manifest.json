@@ -1,0 +1,39 @@
+{
+  "run_folder": "ijea_versi_05_11_2026_105646",
+  "run_path": "/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646",
+  "pipeline_version": "v32_GHSPOP_VERIFIED_LOCAL_EN",
+  "status": "completed",
+  "started_at_wita": "2026-11-05T10:56:46.851253+08:00",
+  "updated_at_wita": "2026-11-05T11:01:21.126293+08:00",
+  "timezone": "Asia/Makassar (UTC+08:00)",
+  "years": [
+    2016,
+    2020,
+    2025
+  ],
+  "existing_output_policy": "overwrite",
+  "year_status": {
+    "2016": {
+      "status": "completed",
+      "error": null,
+      "failure_log": null,
+      "domestic_demand_method": "ghs_pop_r2023a_conservative_counts",
+      "population_qa_json": "/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_coverage_report_2016.json"
+    },
+    "2020": {
+      "status": "completed",
+      "error": null,
+      "failure_log": null,
+      "domestic_demand_method": "ghs_pop_r2023a_conservative_counts",
+      "population_qa_json": "/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_coverage_report_2020.json"
+    },
+    "2025": {
+      "status": "completed",
+      "error": null,
+      "failure_log": null,
+      "domestic_demand_method": "ghs_pop_r2023a_conservative_counts",
+      "population_qa_json": "/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_coverage_report_2025.json"
+    }
+  },
+  "completed_at_wita": "2026-11-05T11:01:21.122002+08:00"
+}

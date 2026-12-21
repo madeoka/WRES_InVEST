@@ -1,0 +1,57 @@
+{
+  "path": "/mnt/d/Work/invest/project_ijea_das_saba/data_raw/demand/ghs_pop_r2023a/ghs_pop_native_count_2025.tif",
+  "crs": "ESRI:54009",
+  "transform": [
+    100.0,
+    0.0,
+    11443200.0,
+    0.0,
+    -100.0,
+    -1009700.0
+  ],
+  "shape": [
+    201,
+    208
+  ],
+  "sha256": "18fc9c6371e89c411a1e07a8cd16f7468fabda8bec54aa5cdc1a18fec79cb252",
+  "native_valid_pixels": 41808,
+  "native_invalid_pixels": 0,
+  "units": "persons/native_pixel",
+  "allocation": "native-cell areal-overlap fractions in source projected CRS",
+  "allocated_population": 73030.45349058806,
+  "native_population_over_supported_analysis_cells": 73030.45349058806,
+  "population_mass_residual": 0.0,
+  "maximum_native_cell_fraction_allocated": 1.0000000000000004,
+  "domain_pixels": 161395,
+  "unresolved_pixels": 0,
+  "year": 2025,
+  "source": "GHS-POP R2023A",
+  "temporal_plan": {
+    "source": "GHS-POP R2023A",
+    "collection": "JRC/GHSL/P2023A/GHS_POP",
+    "target_year": 2025,
+    "epochs": [
+      2025
+    ],
+    "weights": [
+      1.0
+    ],
+    "temporal_method": "native_epoch",
+    "includes_projected_epoch": true,
+    "native_band": "population_count",
+    "units": "persons/native_pixel",
+    "dataset_doi": "10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE"
+  },
+  "initially_missing_pixels": 0,
+  "bounded_imputed_pixels": 0,
+  "open_water_zero_assumption_pixels": 0,
+  "coverage_raster": "/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_source_coverage_fraction_2025.tif",
+  "quality_legend": {
+    "1": "complete native-count support",
+    "5": "incomplete support; not population zero"
+  },
+  "domestic_demand_method": "ghs_pop_r2023a_conservative_counts",
+  "population_count_raster": "/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_count_analysis_grid_2025.tif",
+  "total_domestic_demand_m3_year": 3198733.8628877564,
+  "total_agricultural_demand_m3_year": 16335000.0
+}

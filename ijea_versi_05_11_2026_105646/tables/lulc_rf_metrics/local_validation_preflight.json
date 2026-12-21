@@ -1,0 +1,10 @@
+{
+  "usable": true,
+  "reason": "class_stratified_internal_point_holdout",
+  "validation_mode": "class_stratified_internal_point_holdout",
+  "training_n": 167,
+  "validation_n": 72,
+  "reference_year": null,
+  "reference_temporal_status": "undocumented",
+  "interpretation": "Internal point holdout does not constitute spatially independent or historical validation."
+}

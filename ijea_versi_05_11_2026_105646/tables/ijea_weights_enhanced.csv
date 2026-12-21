@@ -1,0 +1,6 @@
+component,weight
+water_supply,0.3
+sediment_regulation,0.2
+nutrient_regulation,0.2
+demand_balance,0.25
+runoff_regulation_proxy,0.05

@@ -1,0 +1,4 @@
+parameter,value,unit,description
+per_capita_l_per_day,120,liter/person/day,Domestic water demand proxy.
+builtup_demand_m3_per_ha_yr,1500,m3/ha/year,Fallback built-up water demand proxy.
+crop_water_requirement_m3_per_ha_yr,10000,m3/ha/year,Agricultural/cropland water demand proxy.

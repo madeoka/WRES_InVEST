@@ -1,0 +1,58 @@
+label,path,status,exists,valid_raster,size_mb,year
+Final operational LULC,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/lulc/lulc_operational_2016.tif,available,True,True,0.68,2016
+Sentinel-2 RF metrics,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/tables/lulc_rf_metrics/sentinel2_rf_lulc_summary_2016.csv,available,True,not_applicable,0.0,2016
+Dynamic World reference,not_available,missing,False,not_applicable,0.0,2016
+CHIRPS precipitation,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/gee_exports/precip_chirps_2016.tif,available,True,True,0.0,2016
+ERA5 temperature,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/gee_exports/t2m_era5land_mean_2016.tif,available,True,True,0.0,2016
+ET0 Hargreaves,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/climate/eto_hargreaves_2016.tif,available,True,True,0.0,2016
+LULC UTM,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/invest_ready/lulc_sentinel2_rf_2016_utm.tif,available,True,True,0.06,2016
+Precip UTM,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/invest_ready/precip_chirps_2016_utm.tif,available,True,True,4.09,2016
+Water supply,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/water_supply_volume_m3_yr_2016.tif,available,True,True,0.89,2016
+Total demand,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/total_water_demand_common_m3_yr_2016.tif,available,True,True,0.68,2016
+Population QA report,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_coverage_report_2016.json,available,True,not_applicable,0.0,2016
+Population QA map,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_quality_2016.tif,available,True,True,0.01,2016
+Population count,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_count_analysis_grid_2016.tif,available,True,True,0.78,2016
+Common accounting domain,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/supply_demand_common_domain_2016.tif,available,True,True,0.24,2016
+Ratio denominator status,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/ESDR_denominator_status_2016.tif,available,True,True,0.26,2016
+ESDR,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/ESDR_supply_demand_ratio_2016.tif,available,True,True,0.74,2016
+I-JEA enhanced,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/ijea_enhanced/IJEA_enhanced_supply_demand_2016.tif,available,True,True,1.32,2016
+Priority zones,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/priority_zones/priority_management_zones_2016.tif,available,True,True,0.02,2016
+Zonal summary CSV,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/zonal_summary/zonal_supply_demand_ijea_2016.csv,available,True,not_applicable,0.0,2016
+Final operational LULC,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/lulc/lulc_operational_2020.tif,available,True,True,0.66,2020
+Sentinel-2 RF metrics,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/tables/lulc_rf_metrics/sentinel2_rf_lulc_summary_2020.csv,available,True,not_applicable,0.0,2020
+Dynamic World reference,not_available,missing,False,not_applicable,0.0,2020
+CHIRPS precipitation,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/gee_exports/precip_chirps_2020.tif,available,True,True,0.0,2020
+ERA5 temperature,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/gee_exports/t2m_era5land_mean_2020.tif,available,True,True,0.0,2020
+ET0 Hargreaves,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/climate/eto_hargreaves_2020.tif,available,True,True,0.0,2020
+LULC UTM,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/invest_ready/lulc_sentinel2_rf_2020_utm.tif,available,True,True,0.06,2020
+Precip UTM,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/invest_ready/precip_chirps_2020_utm.tif,available,True,True,3.95,2020
+Water supply,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/water_supply_volume_m3_yr_2020.tif,available,True,True,0.9,2020
+Total demand,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/total_water_demand_common_m3_yr_2020.tif,available,True,True,0.68,2020
+Population QA report,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_coverage_report_2020.json,available,True,not_applicable,0.0,2020
+Population QA map,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_quality_2020.tif,available,True,True,0.01,2020
+Population count,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_count_analysis_grid_2020.tif,available,True,True,0.78,2020
+Common accounting domain,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/supply_demand_common_domain_2020.tif,available,True,True,0.24,2020
+Ratio denominator status,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/ESDR_denominator_status_2020.tif,available,True,True,0.27,2020
+ESDR,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/ESDR_supply_demand_ratio_2020.tif,available,True,True,0.75,2020
+I-JEA enhanced,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/ijea_enhanced/IJEA_enhanced_supply_demand_2020.tif,available,True,True,1.32,2020
+Priority zones,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/priority_zones/priority_management_zones_2020.tif,available,True,True,0.02,2020
+Zonal summary CSV,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/zonal_summary/zonal_supply_demand_ijea_2020.csv,available,True,not_applicable,0.0,2020
+Final operational LULC,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/lulc/lulc_operational_2025.tif,available,True,True,0.66,2025
+Sentinel-2 RF metrics,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/tables/lulc_rf_metrics/sentinel2_rf_lulc_summary_2025.csv,available,True,not_applicable,0.0,2025
+Dynamic World reference,not_available,missing,False,not_applicable,0.0,2025
+CHIRPS precipitation,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/gee_exports/precip_chirps_2025.tif,available,True,True,0.0,2025
+ERA5 temperature,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/gee_exports/t2m_era5land_mean_2025.tif,available,True,True,0.0,2025
+ET0 Hargreaves,/mnt/d/Work/invest/project_ijea_das_saba/data_raw/climate/eto_hargreaves_2025.tif,available,True,True,0.0,2025
+LULC UTM,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/invest_ready/lulc_sentinel2_rf_2025_utm.tif,available,True,True,0.06,2025
+Precip UTM,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/invest_ready/precip_chirps_2025_utm.tif,available,True,True,4.04,2025
+Water supply,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/water_supply_volume_m3_yr_2025.tif,available,True,True,0.88,2025
+Total demand,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/total_water_demand_common_m3_yr_2025.tif,available,True,True,0.69,2025
+Population QA report,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_coverage_report_2025.json,available,True,not_applicable,0.0,2025
+Population QA map,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_qa/population_quality_2025.tif,available,True,True,0.01,2025
+Population count,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/demand/population_count_analysis_grid_2025.tif,available,True,True,0.79,2025
+Common accounting domain,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/supply_demand_common_domain_2025.tif,available,True,True,0.24,2025
+Ratio denominator status,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/ESDR_denominator_status_2025.tif,available,True,True,0.26,2025
+ESDR,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/supply_demand_balance/ESDR_supply_demand_ratio_2025.tif,available,True,True,0.75,2025
+I-JEA enhanced,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/ijea_enhanced/IJEA_enhanced_supply_demand_2025.tif,available,True,True,1.31,2025
+Priority zones,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/priority_zones/priority_management_zones_2025.tif,available,True,True,0.02,2025
+Zonal summary CSV,/mnt/d/Work/invest/project_ijea_das_saba/outputs/ijea_versi_05_11_2026_105646/zonal_summary/zonal_supply_demand_ijea_2025.csv,available,True,not_applicable,0.0,2025

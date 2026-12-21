@@ -1,0 +1,123 @@
+{
+  "source": "GHS-POP R2023A",
+  "earth_engine_population_download": false,
+  "status": "complete",
+  "years": {
+    "2016": {
+      "path": "/mnt/d/Work/invest/project_ijea_das_saba/data_raw/demand/ghs_pop_r2023a/ghs_pop_native_count_2016.tif",
+      "crs": "ESRI:54009",
+      "shape": [
+        201,
+        208
+      ],
+      "transform": [
+        100.0,
+        0.0,
+        11443200.0,
+        0.0,
+        -100.0,
+        -1009700.0
+      ],
+      "nodata": -200.0,
+      "units": "persons/native_pixel",
+      "checked_native_cells": 15887,
+      "invalid_native_cells": 0,
+      "minimum_count": 0.0,
+      "maximum_count": 393.35699462890625,
+      "temporal_plan": {
+        "source": "GHS-POP R2023A",
+        "collection": "JRC/GHSL/P2023A/GHS_POP",
+        "target_year": 2016,
+        "epochs": [
+          2015,
+          2020
+        ],
+        "weights": [
+          0.8,
+          0.2
+        ],
+        "temporal_method": "linear_interpolation_of_native_counts",
+        "includes_projected_epoch": false,
+        "native_band": "population_count",
+        "units": "persons/native_pixel",
+        "dataset_doi": "10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE"
+      }
+    },
+    "2020": {
+      "path": "/mnt/d/Work/invest/project_ijea_das_saba/data_raw/demand/ghs_pop_r2023a/ghs_pop_native_count_2020.tif",
+      "crs": "ESRI:54009",
+      "shape": [
+        201,
+        208
+      ],
+      "transform": [
+        100.0,
+        0.0,
+        11443200.0,
+        0.0,
+        -100.0,
+        -1009700.0
+      ],
+      "nodata": -200.0,
+      "units": "persons/native_pixel",
+      "checked_native_cells": 15887,
+      "invalid_native_cells": 0,
+      "minimum_count": 0.0,
+      "maximum_count": 398.47979736328125,
+      "temporal_plan": {
+        "source": "GHS-POP R2023A",
+        "collection": "JRC/GHSL/P2023A/GHS_POP",
+        "target_year": 2020,
+        "epochs": [
+          2020
+        ],
+        "weights": [
+          1.0
+        ],
+        "temporal_method": "native_epoch",
+        "includes_projected_epoch": false,
+        "native_band": "population_count",
+        "units": "persons/native_pixel",
+        "dataset_doi": "10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE"
+      }
+    },
+    "2025": {
+      "path": "/mnt/d/Work/invest/project_ijea_das_saba/data_raw/demand/ghs_pop_r2023a/ghs_pop_native_count_2025.tif",
+      "crs": "ESRI:54009",
+      "shape": [
+        201,
+        208
+      ],
+      "transform": [
+        100.0,
+        0.0,
+        11443200.0,
+        0.0,
+        -100.0,
+        -1009700.0
+      ],
+      "nodata": -200.0,
+      "units": "persons/native_pixel",
+      "checked_native_cells": 15887,
+      "invalid_native_cells": 0,
+      "minimum_count": 0.0,
+      "maximum_count": 401.265625,
+      "temporal_plan": {
+        "source": "GHS-POP R2023A",
+        "collection": "JRC/GHSL/P2023A/GHS_POP",
+        "target_year": 2025,
+        "epochs": [
+          2025
+        ],
+        "weights": [
+          1.0
+        ],
+        "temporal_method": "native_epoch",
+        "includes_projected_epoch": true,
+        "native_band": "population_count",
+        "units": "persons/native_pixel",
+        "dataset_doi": "10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE"
+      }
+    }
+  }
+}

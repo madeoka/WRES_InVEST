@@ -1,0 +1,9 @@
+reference_class,1_water,2_trees,3_grass,4_flooded_vegetation,5_crops,6_shrub_and_scrub,7_built,8_bare
+1_water,8,0,0,1,0,0,0,0
+2_trees,0,7,1,0,0,0,1,0
+3_grass,1,0,1,0,1,4,2,0
+4_flooded_vegetation,4,0,0,3,0,0,1,1
+5_crops,0,0,0,2,5,1,1,0
+6_shrub_and_scrub,0,1,0,0,3,3,1,1
+7_built,1,0,0,0,1,0,4,3
+8_bare,0,0,0,1,0,1,3,4
